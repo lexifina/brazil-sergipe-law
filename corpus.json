@@ -1,0 +1,12 @@
+{
+ "corpus": "br/sergipe/acts",
+ "path": "brazil/sergipe/acts",
+ "publisher": "Assembleia Legislativa do Estado de Sergipe",
+ "name": "Sergipe",
+ "code": "BR-SE",
+ "language": "pt",
+ "acts": 5,
+ "history": "current-only",
+ "checked_on": "2026-12-13",
+ "source": "https://al.se.leg.br/"
+}
