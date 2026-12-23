@@ -8,5 +8,9 @@
  "acts": 5,
  "history": "current-only",
  "checked_on": "2026-12-13",
- "source": "https://al.se.leg.br/"
+ "source": "https://al.se.leg.br/",
+ "in_force_trailer": "In-force",
+ "history_from": "1977-12-21",
+ "record_to": "2026-12-13",
+ "coverage": "5 acts: 5 dated by their own heading, from 1977-12-21 to 2022-12-28; current text only, as the publisher gave it"
 }
